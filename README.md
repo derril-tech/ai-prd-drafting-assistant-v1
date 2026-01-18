@@ -1,8 +1,6 @@
 # 📄 AI PRD Drafting Assistant
 **with LangGraph Multi-Agent Workflows**
 
-🌐 **See the Live Application**: [https://ai-prd-drafting-assistant.vercel.app/](https://ai-prd-drafting-assistant.vercel.app/)
-
 > **Transform GitHub issues and product ideas into structured, production-ready PRDs with AI agents. Collaborate with specialized agents for product scope, UX flows, risks, and edge cases—all in one document.** ⚡
 
 ---
@@ -176,16 +174,8 @@
 
 ---
 
-## 📞 Support
-
-- 🐛 **Issues**: [GitHub Issues](https://github.com/derril-tech/ai-prd-drafting-assistant/issues)
-- 💬 **Discussions**: [GitHub Discussions](https://github.com/derril-tech/ai-prd-drafting-assistant/discussions)
-
----
 
 <div align="center">
-
-**⭐ Star this repo if you find it useful!**
 
 Made with ❤️ and ☕ by [Derril Filemon](https://github.com/derril-tech)
 
